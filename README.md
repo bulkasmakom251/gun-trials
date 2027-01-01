@@ -16,7 +16,7 @@ cool game about guns, slashes, cash and gods
 
 <p align="center">
   <img src="image (17).png" width="49%">
-  <img src="image(18).png" width="49%">
+  <img src="image (18).png" width="49%">
 </p>
 
 
