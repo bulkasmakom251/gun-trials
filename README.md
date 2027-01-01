@@ -1,10 +1,6 @@
 # GUN TRIALS
 
 <p align="center">
-  <img src="assets/photo_5314312341748916701_w.jpg" width="100%" alt="Gun Trials">
-</p>
-
-<p align="center">
   <b>A 2D run-and-gun game about guns, cash, knives, and gods.</b>
 </p>
 
