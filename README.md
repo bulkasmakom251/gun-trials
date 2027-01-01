@@ -1,7 +1,7 @@
 # GUN TRIALS
 
 <p align="center">
-  <img src="image (16).png" width="100%" alt="Gun Trials">
+  <img src="assets/photo_5314312341748916701_w.jpg" width="100%" alt="Gun Trials">
 </p>
 
 <p align="center">
@@ -17,8 +17,8 @@
 ## Screenshots & Gameplay
 
 <p align="center">
-  <img src="assets/image.png" width="49%">
-  <img src="assets/photo_5314312341748916701_w.jpg" width="49%">
+  <img src="image (16).png" width="49%">
+  <img src="image.png" width="49%">
 </p>
 
 
